@@ -351,7 +351,7 @@ svg use { stroke-width: 6; }
 .is-single .vcard { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 48px; align-items: center; }
 .is-single .vtext h3 { font-size: clamp(40px, 5vw, 72px); }
 .is-vertical .vgrid { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; }
-.vcard.vertical { width: min(100%, calc(50vh * 9 / 16), 300px); }
+.vcard.vertical { width: min(100%, calc(50vh * 9 / 16), 300px, calc((100% - 96px) / 4)); }
 .vcard.vertical .media { aspect-ratio: 9 / 16; }
 .vcard.vertical .vtext h3 { font-size: clamp(20px, 1.8vw, 26px); }
 .vcard .placeholder strong { font-size: clamp(22px, 2.4vw, 34px); }

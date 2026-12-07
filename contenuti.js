@@ -14,8 +14,8 @@ window.PORTFOLIO = {
   showreel: {
     youtube: "",
     vimeo: "",
-    file: "",
-    durata: "01:10"
+    file: "video/showreel.mp4",
+    durata: "01:12"
   },
 
   // ---------- SEZIONI DEI VIDEO ----------
@@ -82,6 +82,16 @@ window.PORTFOLIO = {
       formato: "16:9",
       video: [
         {
+          titolo: "Intervista a Leonardo Graziano",
+          tipo: "Intervista professionale",
+          durata: "26:01",
+          ruolo: "Montaggio, grafiche e sottotitoli",
+          descrizione: "Il doppiatore italiano di Sheldon Cooper in The Big Bang Theory e di Naruto, intervistato sul palco di Ortigia Comics 2026.",
+          youtube: "",
+          immagine: "img/intervista-graziano.jpg",
+          file: "video/intervista-graziano.mp4"
+        },
+        {
           titolo: "The Academy",
           tipo: "Intervista formato meme",
           durata: "02:41",
@@ -90,16 +100,6 @@ window.PORTFOLIO = {
           youtube: "",
           immagine: "img/intervista-taw.jpg",
           file: "video/intervista-taw.mp4"
-        },
-        {
-          titolo: "Intervista a Leonardo Graziano",
-          tipo: "Intervista professionale",
-          inArrivo: "coming soon",
-          durata: "",
-          ruolo: "Montaggio",
-          descrizione: "Il doppiatore italiano di Sheldon Cooper in The Big Bang Theory e di Naruto. Video in fase di montaggio.",
-          youtube: "",
-          immagine: ""
         }
       ]
     },
@@ -110,9 +110,10 @@ window.PORTFOLIO = {
       parola: "feed",
       formato: "9:16",
       video: [
-        { titolo: "Ortigia Comics & Games · Grazie 1000", tipo: "Reel", durata: "00:36", ruolo: "", descrizione: "", youtube: "", immagine: "img/ortigia-grazie-1000.jpg", file: "video/ortigia-grazie-1000.mp4" },
-        { titolo: "Intervista a Leonardo Graziano", tipo: "Reel", durata: "01:08", ruolo: "", descrizione: "", youtube: "", immagine: "img/intervista-graziano-reel.jpg", file: "video/intervista-graziano-reel.mp4" },
-        { titolo: "Ortigia Comics 2026", tipo: "Reel", durata: "", ruolo: "", descrizione: "", youtube: "", immagine: "" }
+        { titolo: "Ortigia Comics & Games · Grazie 1000", tipo: "Reel evento", durata: "00:36", ruolo: "Reel evento", descrizione: "", youtube: "", immagine: "img/ortigia-grazie-1000.jpg", file: "video/ortigia-grazie-1000.mp4" },
+        { titolo: "Intervista a Leonardo Graziano", tipo: "Reel intervista", durata: "01:08", ruolo: "Reel intervista", descrizione: "", youtube: "", immagine: "img/intervista-graziano-reel.jpg", file: "video/intervista-graziano-reel.mp4" },
+        { titolo: "Never take this elevator", tipo: "Clip streamer", durata: "00:22", ruolo: "Clip streamer · Foltyn", descrizione: "", youtube: "", immagine: "img/foltyn-ascensore.jpg", file: "video/foltyn-ascensore.mp4" },
+        { titolo: "1977 or 2026?", tipo: "Edit a ritmo", durata: "00:16", ruolo: "Edit a ritmo", descrizione: "", youtube: "", immagine: "img/1977-or-2026.jpg", file: "video/1977-or-2026.mp4" }
       ]
     },
     {
@@ -184,14 +185,6 @@ window.PORTFOLIO = {
 
   // ---------- EVENTI DAL VIVO ----------
   eventi: [
-    {
-      data: "11/2026",
-      titolo: "Milan Games Week & Cartoomics 2026 · Milano",
-      punti: [
-        "In programma dal 27 al 29 novembre, a Fiera Milano",
-        "Per conto di RMS"
-      ]
-    },
     {
       data: "10/2026",
       titolo: "Ortigia Comics 2026 · Siracusa",
