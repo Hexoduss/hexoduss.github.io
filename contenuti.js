@@ -15,7 +15,7 @@ window.PORTFOLIO = {
     youtube: "",
     vimeo: "",
     file: "video/showreel.mp4",
-    durata: "01:12"
+    durata: "00:43"
   },
 
   // ---------- SEZIONI DEI VIDEO ----------
