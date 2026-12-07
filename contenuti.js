@@ -110,10 +110,10 @@ window.PORTFOLIO = {
       parola: "feed",
       formato: "9:16",
       video: [
-        { titolo: "Ortigia Comics & Games · Grazie 1000", tipo: "Reel evento", durata: "00:36", ruolo: "Reel evento", descrizione: "", youtube: "", immagine: "img/ortigia-grazie-1000.jpg", file: "video/ortigia-grazie-1000.mp4" },
-        { titolo: "Intervista a Leonardo Graziano", tipo: "Reel intervista", durata: "01:08", ruolo: "Reel intervista", descrizione: "", youtube: "", immagine: "img/intervista-graziano-reel.jpg", file: "video/intervista-graziano-reel.mp4" },
-        { titolo: "Never take this elevator", tipo: "Clip streamer", durata: "00:22", ruolo: "Clip streamer · Foltyn", descrizione: "", youtube: "", immagine: "img/foltyn-ascensore.jpg", file: "video/foltyn-ascensore.mp4" },
-        { titolo: "1977 or 2026?", tipo: "Edit a ritmo", durata: "00:16", ruolo: "Edit a ritmo", descrizione: "", youtube: "", immagine: "img/1977-or-2026.jpg", file: "video/1977-or-2026.mp4" }
+        { titolo: "IShowSpeed", tipo: "Clip podcast", durata: "00:38", ruolo: "Clip dall'intervista di Aspire, sottotitolata", descrizione: "", youtube: "", immagine: "img/ishowspeed-fama.jpg", file: "video/ishowspeed-fama.mp4" },
+        { titolo: "Leonardo Graziano", tipo: "Reel intervista", durata: "01:08", ruolo: "Estratto dell'intervista, sottotitolato", descrizione: "", youtube: "", immagine: "img/intervista-graziano-reel.jpg", file: "video/intervista-graziano-reel.mp4" },
+        { titolo: "L'ascensore di GTA 6", tipo: "Clip streamer", durata: "00:22", ruolo: "Clip di Foltyn con reazione e sottotitoli", descrizione: "", youtube: "", immagine: "img/foltyn-ascensore.jpg", file: "video/foltyn-ascensore.mp4" },
+        { titolo: "1977 o 2026?", tipo: "Edit a ritmo", durata: "00:16", ruolo: "Smokey and the Bandit contro GTA 6", descrizione: "", youtube: "", immagine: "img/1977-or-2026.jpg", file: "video/1977-or-2026.mp4" }
       ]
     },
     {
